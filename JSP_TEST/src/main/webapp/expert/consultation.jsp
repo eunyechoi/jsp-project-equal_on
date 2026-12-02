@@ -9,50 +9,59 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<!-- 실행했을 때 페이지의 제목으로 표시될 파트 -->
     <title>상담 신청 | EQUAL:ON</title>
 
+<!-- CSS를 연결하여 꾸미기 가능하도록 하는 파트 -->
     <link rel="stylesheet"
           href="${pageContext.request.contextPath}/css/common.css">
 
     <link rel="stylesheet"
           href="${pageContext.request.contextPath}/css/consultation.css">
-
+<!-- 자바스크립트와 연결하는 파트 -->
     <script src="${pageContext.request.contextPath}/js/consultation.js" defer></script>
 </head>
 
 <body>
 
+<!-- 페이지에서 사용되어질 헤더 태그 -->
     <%@ include file="/common/header.jsp" %>
 
     <main class="consultation-page">
 
-        <!-- 페이지 소개 -->
+        <!-- 페이지 소개 및 주 제목 파트가 되어질 피트 -->
         <section class="consultation-hero">
             <div class="consultation-hero-content">
+
+         <!-- 페이지에서 주제를 영어로 표시하기 위한 파트 -->
                 <span>CONSULTATION</span>
 
+         <!-- 글씨가 제일 크고 굵게 표시되어질 대제목 파트 -->
                 <h1>도움이 필요하다면<br>언제든지 이야기를 시작하세요.</h1>
 
+         <!-- 주의사항 및 필요한 내용 확인하기 위해 표시될 파트 -->
                 <p>
                     필요한 지원과 상담에 관한 내용을 작성해 주세요.
-                    <br>
+                    <br> <!-- 줄바꿈 -->
                     작성한 내용은 프로젝트 시연용으로만 처리됩니다.
                 </p>
             </div>
         </section>
 
 
-        <!-- 신청서 -->
+        <!-- 신청서 작성하도록 하기위한 파트 -->
         <section class="consultation-section">
 
             <div class="consultation-heading">
                 <h2>상담 신청서</h2>
+
+         <!-- * 표시를 함으로 반드시 입력해야함을 알려주는 파트 -->
                 <p>
                     <span>*</span> 표시는 필수 입력 항목입니다.
                 </p>
             </div>
 
-
+         <!--  -->
             <form id="consultationForm"
                   action="${pageContext.request.contextPath}/expert/complete.jsp"
                   method="post">
