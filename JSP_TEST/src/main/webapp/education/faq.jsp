@@ -10,13 +10,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <%-- 페이지의 제목을 설정 --%>
     <title>FAQ 및 상황별 대처 | EQUAL:ON</title>
 
     <link rel="stylesheet"
           href="${pageContext.request.contextPath}/css/common.css">
 
+    <%-- 페이지에서만 적용되는 스타일 연결 --%>
     <link rel="stylesheet"
           href="${pageContext.request.contextPath}/css/faq.css">
+
 
     <script src="${pageContext.request.contextPath}/js/faq.js"
             defer></script>
@@ -24,21 +27,26 @@
 
 <body>
 
+    <%-- 공통 헤더를 불러와 다른 페이지와 동일한 상단 메뉴 구성 --%>
     <%@ include file="/common/header.jsp" %>
 
+    <%-- FAQ 페이지의 내용을 전체적으로 감싸주는 영역 --%>
     <main class="faq-page">
 
-        <!-- 1. 페이지 소개 -->
+        <%-- 1. FAQ 페이지를 소개하는 영역 --%>
         <section class="faq-intro">
 
             <div class="faq-container">
 
+                <%-- 페이지의 성격을 보여주는 소제목 --%>
                 <span class="faq-eyebrow">
                     EQUAL:ON FAQ
                 </span>
 
+                <%-- FAQ 페이지의 메인 제목으로 표시 --%>
                 <h1>궁금한 상황, 올바른 대처 방법을 알아보세요.</h1>
 
+                <%-- 페이지에서 제공하는 정보에 대한 간단한 설명 --%>
                 <p>
                     성폭력 및 디지털 성범죄와 관련된 다양한 상황에 대해
                     올바르게 이해하고 대처할 수 있도록 안내합니다.
@@ -49,11 +57,12 @@
         </section>
 
 
-        <!-- 2. FAQ 영역 -->
+        <%-- 2. 자주 묻는 질문들을 보여주는 표시 --%>
         <section class="faq-content">
 
             <div class="faq-container">
 
+                <%-- FAQ 목록 위에 표시되는 안내 제목과 설명 --%>
                 <div class="faq-heading">
 
                     <h2>자주 묻는 질문</h2>
@@ -65,33 +74,38 @@
                 </div>
 
 
-                <!-- 카테고리 탭 -->
+                <%-- 질문을 주제별로 구분해서 볼 수 있는 카테고리 버튼 --%>
                 <div class="faq-categories">
 
+                    <%-- 전체 질문을 보여주는 기본 카테고리 --%>
                     <button type="button"
                             class="category-button active"
                             data-category="all">
                         전체
                     </button>
 
+                    <%-- 피해를 입었을 때 필요한 대처 방법 --%>
                     <button type="button"
                             class="category-button"
                             data-category="victim">
                         피해 발생 시
                     </button>
 
+                    <%-- 주변 사람이 피해 사실을 알게 되었을 때의 대처 방법 --%>
                     <button type="button"
                             class="category-button"
                             data-category="support">
                         주변인의 대처
                     </button>
 
+                    <%-- 디지털 성범죄와 관련된 질문 모음 --%>
                     <button type="button"
                             class="category-button"
                             data-category="digital">
                         디지털 성범죄
                     </button>
 
+                    <%-- 신고와 전문 상담에 관한 질문 모음 --%>
                     <button type="button"
                             class="category-button"
                             data-category="report">
@@ -101,14 +115,15 @@
                 </div>
 
 
-                <!-- 질문 목록 -->
+                <%-- 선택한 카테고리에 해당하는 질문들이 표시되는 영역 --%>
                 <div class="faq-list">
 
 
-                    <!-- 피해 발생 시 -->
+                    <%-- 피해 발생 시 피해를 입었을 때 가장 먼저 해야 할 일 표시 --%>
                     <article class="faq-item"
                              data-category="victim">
 
+                        <%-- 버튼을 클릭하면 아래에 답변이 나타나도록 구성 --%>
                         <button type="button"
                                 class="faq-question"
                                 aria-expanded="false">
@@ -118,10 +133,12 @@
                                 성폭력 피해를 입었다면 가장 먼저 무엇을 해야 하나요?
                             </span>
 
+                            <%-- 답변을 열고 닫을 때 사용하는 표시 --%>
                             <span class="faq-arrow">+</span>
 
                         </button>
 
+                        <%-- 질문을 클릭하기 전까지는 답변을 숨겨둠 --%>
                         <div class="faq-answer" hidden>
 
                             <div class="answer-inner">
@@ -149,6 +166,7 @@
                     </article>
 
 
+                    <%-- 피해 발생 시 피해 당시 저항하지 못한 경우에는 그거에 대한 안내 --%>
                     <article class="faq-item"
                              data-category="victim">
 
@@ -191,7 +209,7 @@
                     </article>
 
 
-                    <!-- 주변인의 대처 -->
+                    <%-- 주변인의 대처를 친구가 피해 사실을 이야기했을 때에 대처 방법 설명 --%>
                     <article class="faq-item"
                              data-category="support">
 
@@ -234,6 +252,7 @@
                     </article>
 
 
+                    <%-- [주변인의 대처] 피해자가 도움을 원하지 않을 때의 대응 방법 --%>
                     <article class="faq-item"
                              data-category="support">
 
@@ -276,7 +295,7 @@
                     </article>
 
 
-                    <!-- 디지털 성범죄 -->
+                    <%-- [디지털 성범죄] 불법 촬영물이나 유포물을 발견했을 때의 대처 방법 --%>
                     <article class="faq-item"
                              data-category="digital">
 
@@ -319,6 +338,7 @@
                     </article>
 
 
+                    <%-- [디지털 성범죄] 촬영 동의와 온라인 유포 동의의 차이 안내 --%>
                     <article class="faq-item"
                              data-category="digital">
 
@@ -361,7 +381,7 @@
                     </article>
 
 
-                    <!-- 신고 및 상담 -->
+                    <%-- [신고 및 상담] 신고 과정에서 신원이 노출될까 걱정되는 경우 --%>
                     <article class="faq-item"
                              data-category="report">
 
@@ -404,6 +424,7 @@
                     </article>
 
 
+                    <%-- [신고 및 상담] 전문적인 상담과 지원을 받을 수 있는 기관 안내 --%>
                     <article class="faq-item"
                              data-category="report">
 
@@ -448,6 +469,7 @@
 
                 </div>
 
+                <%-- 선택한 카테고리에 질문이 없을 때 보여줄 안내 문구 --%>
                 <p id="empty-message" hidden>
                     해당 카테고리에 등록된 질문이 없습니다.
                 </p>
@@ -457,25 +479,29 @@
         </section>
 
 
-        <!-- 3. 도움 안내 -->
+        <%-- 3. 긴급 상황이나 도움이 필요할 때 참고할 수 있는 안내 영역 --%>
         <section class="faq-help">
 
             <div class="faq-container">
 
+                <%-- 도움이 필요한 사람들에게 전달하는 안내 제목 --%>
                 <h2>혼자 고민하지 마세요.</h2>
 
                 <p>
                     도움이 필요한 상황이라면 전문 기관에 상담을 요청할 수 있습니다.
                 </p>
 
+                <%-- 주요 신고 및 상담 연락처를 카드 형태로 표시 --%>
                 <div class="faq-help-cards">
 
+                    <%-- 긴급한 위험이나 범죄 피해가 발생했을 때 이용하는 신고 번호 안내 --%>
                     <div class="faq-help-card">
                         <h3>긴급 신고</h3>
                         <strong>112</strong>
                         <p>긴급한 위험이나 범죄 피해 신고</p>
                     </div>
 
+                    <%-- 여성폭력 피해 상담 및 지원 안내를 받을 수 있는 연락처 --%>
                     <div class="faq-help-card">
                         <h3>여성긴급전화</h3>
                         <strong>1366</strong>
@@ -484,6 +510,7 @@
 
                 </div>
 
+                <%-- 이 페이지가 제공하는 정보의 범위와 한계를 안내 --%>
                 <p class="faq-help-notice">
                     ※ 본 페이지는 일반적인 정보 제공을 위한 교육 콘텐츠이며,
                     개별 사건에 대한 법률적 판단이나 전문 상담을 대신하지 않습니다.
@@ -495,6 +522,7 @@
 
     </main>
 
+    <%-- 페이지에 푸터 표시 --%>
     <%@ include file="/common/footer.jsp" %>
 
 </body>
